@@ -1,1 +1,0 @@
-# Japharytungirayo-lgtm.github.hl
